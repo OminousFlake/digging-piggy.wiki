@@ -1,7 +1,7 @@
 ### Description
-The aim of the game is to guide Billy through the level, knocking the monsters through the holes you dig. When a monster is trapped in a hole, Billy can then close it, causing the monster to fall down and disappear. Some monsters are more tough than others and need to fall several floors before the disappear. If Billy is not fast enough, the trapped monster will dig itself out of the hole and become annoyed.
+The aim of the game is to guide Piggy through the level, knocking the monsters through the holes you dig. When a monster is trapped in a hole, Piggy can then close it, causing the monster to fall down and disappear. Some monsters are more tough than others and need to fall several floors before the disappear. If Piggy is not fast enough, the trapped monster will dig itself out of the hole and become annoyed.
 
-Billy often finds things than can help him on his journey. Some of this items are points, others have special abilities. Most of them are automatically collected as Billy walks over them. However, some needs to be picked up. This is done by pausing on top of the item.
+Piggy often finds things than can help him on his journey. Some of this items are points, others have special abilities. Most of them are automatically collected as Piggy walks over them. However, some needs to be picked up. This is done by pausing on top of the item.
 
 
 ### Game logic 
