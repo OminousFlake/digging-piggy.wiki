@@ -1,3 +1,9 @@
+### Description
+The aim of the game is to guide Billy through the level, knocking the monsters through the holes you dig. When a monster is trapped in a hole, Billy can then close it, causing the monster to fall down and disappear. Some monsters are more tough than others and need to fall several floors before the disappear. If Billy is not fast enough, the trapped monster will dig itself out of the hole and become annoyed.
+
+Billy often finds things than can help him on his journey. Some of this items are points, others have special abilities. Most of them are automatically collected as Billy walks over them. However, some needs to be picked up. This is done by pausing on top of the item.
+
+
 ### Game logic 
 The game is a platform game. It has 3 flours and the ground. Flours are connected with ladders.
 
@@ -25,23 +31,34 @@ floors -> 2
 // To be done
 
 ### Bonuses characteristics:
-ring - gives extra points for jumping over the holes
-ball - throw it into enemies by pressing Cntrl.
-glove - fill the holes up faster
-blue spade - dig the holes faster
-bomb - make holes much faster
-rainbow - protect Piggy when he is near an enemy
-wand - let Piggy create magic ladder by pressing Up+Space or Down+Space. It disappears in 5 seconds and enemies can use it.
-clock - giver additional time
-racket - makes you throws more forceful
-book - Piggy doesn't lose one of objects after death
-boot - lets Piggy move faster
+The magic ring - gives points whenever Piggy jumps through a hole
+The ball - use the CTRL-key to throw tennis ball at the monsters
+The powerglove - enables Piggy to close the holes faster
+The powerdrill - enables Piggy to make the holes faster
+The bomb - make holes much faster
+The rainbow - protects Piggy when he is near an enemy
+The magic wand - lets Piggy create magic ladder by pressing Up+Space or Down+Space. It disappears in 5 seconds and enemies can't use it.
+The alarm clock - gives additional time (or resets timer)
+The racket - makes Piggy throw balls harder
+The book - transforms one of the items into a permanent one
+The trainers - lets Piggy move faster
 
 Potions:
 red -flowers are coming down. Each flower costs some points.
 green - freezes all monsters for some time
 blue - transform all monsters into crystals which give Piggy points
 // To be done
+
+Controls:
+arrow up - climb up
+arrow down - climb down
+arrow right - move right
+arrow left - move left
+Spacebar - dig/close a hole
+CTRL -throw a tennis ball
+P - pause
+Esc - end the game
+Enter - access option
 
 ### Piggy's initial characteristics:
 3 hearts
